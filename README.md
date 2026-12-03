@@ -55,7 +55,6 @@ def train_model(model, train_loader, criterion, optimizer, epochs):
 <img width="988" height="482" alt="image" src="https://github.com/user-attachments/assets/3c2aec16-f26a-4aca-8bd5-5cea67fb62e3" />
 
 ### OUTPUT
-<img width="646" height="571" alt="image" src="https://github.com/user-attachments/assets/c41e414c-52c5-4bbd-85dd-850236117a47" />
 
 ## Confusion Matrix
 CONFUSION MATRIX
