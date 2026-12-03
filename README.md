@@ -10,37 +10,28 @@ The Iris dataset consists of 150 samples from three species of iris flowers (Iri
 Include the neural network model diagram.
 
 ## DESIGN STEPS
-### STEP 1: 
+STEP 1:
+Data Collection and Understanding – Load the dataset, inspect features, and identify the target variable.
 
-Write your own steps
+STEP 2:
+Data Cleaning and Encoding – Handle missing values and convert categorical data and labels into numerical form.
 
-### STEP 2: 
+STEP 3:
+Feature Scaling and Data Splitting – Normalize features and split data into training and testing sets.
 
+STEP 4:
+Model Architecture Design – Define the neural network layers, neurons, and activation functions.
 
+STEP 5:
+Model Training and Optimization – Train the model using a loss function and optimizer through backpropagation.
 
-### STEP 3: 
-
-
-
-### STEP 4: 
-
-
-
-### STEP 5: 
-
-
-
-### STEP 6: 
-
-
-
-
-
+STEP 6:
+Model Evaluation and Prediction – Evaluate performance using metrics and make predictions on unseen dat
 ## PROGRAM
 
-### Name:
+### Name:HARISH.S
 
-### Register Number:
+### Register Number:212225243001
 
 ```python
 class IrisClassifier(nn.Module):
@@ -61,19 +52,25 @@ def train_model(model, train_loader, criterion, optimizer, epochs):
 ```
 
 ### Dataset Information
-Include screenshot of the dataset.
+<img width="988" height="482" alt="image" src="https://github.com/user-attachments/assets/3c2aec16-f26a-4aca-8bd5-5cea67fb62e3" />
 
 ### OUTPUT
+<img width="646" height="571" alt="image" src="https://github.com/user-attachments/assets/c41e414c-52c5-4bbd-85dd-850236117a47" />
 
 ## Confusion Matrix
+CONFUSION MATRIX
+<img width="646" height="571" alt="image" src="https://github.com/user-attachments/assets/8152db4a-7b95-4124-8ab2-abda103c7e0b" />
 
-Include confusion matrix here
+
 
 ## Classification Report
 Include classification report here
+<img width="667" height="315" alt="image" src="https://github.com/user-attachments/assets/e2a10267-5bf7-4aad-8852-c0aab4d7f9d0" />
 
 ### New Sample Data Prediction
+<img width="632" height="75" alt="image" src="https://github.com/user-attachments/assets/acbe07c9-4a55-4e4c-824c-68d90107d6d4" />
+
 Include your sample input and output here
 
 ## RESULT
-Include your result here
+The neural network model was trained successfully and customer segments were predicted
